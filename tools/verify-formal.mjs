@@ -6,7 +6,7 @@ Object.assign(globalThis,{DOMMatrix,ImageData,Path2D});
 const {getDocument}=await import('pdfjs-dist/legacy/build/pdf.mjs');
 const report=JSON.parse(await fs.readFile('artifacts/formal-export.json','utf8'));
 const layout=JSON.parse(await fs.readFile('artifacts/formal-layout.json','utf8'));
-assert.equal(report.documentCode,'COREXA-JDK-2026-R4');assert.equal(layout.filter(p=>p.overflow).length,0);
+assert.equal(report.documentCode,'COREXA-JDK-2026-R5');assert.equal(layout.filter(p=>p.overflow).length,0);
 const results=[];
 for(const file of report.exports){
  const bytes=await fs.readFile(file.file),pdf=await PDFDocument.load(bytes),form=pdf.getForm();

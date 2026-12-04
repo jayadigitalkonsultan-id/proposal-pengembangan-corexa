@@ -9,6 +9,7 @@ const manifest=[
  ['formal-proposal.html','formal-proposal.html'],
  ['Proposal-CorExa-JDK.pdf','Proposal-CorExa-JDK.pdf'],
  ['Lembar-Persetujuan-CorExa.pdf','Lembar-Persetujuan-CorExa.pdf'],
+ ['Roadmap-CorExa.pdf','Roadmap-CorExa.pdf'],
  ['Form-Perubahan-Lingkup-CorExa.pdf','Form-Perubahan-Lingkup-CorExa.pdf'],
  ['Company-Profile-JDK.pdf','Company-Profile-JDK.pdf'],
  ['Proposal-CorExa-JDK.zip','Proposal-CorExa-JDK.zip'],

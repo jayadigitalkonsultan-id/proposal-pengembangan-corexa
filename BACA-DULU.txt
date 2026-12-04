@@ -1,11 +1,11 @@
 PROPOSAL COREXA — CV JAYA DIGITAL KONSULTAN
-Versi 4.0 · 25 November 2026
-Kode proposal formal: COREXA-JDK-2026-R4
+Versi 5.0 · 4 Desember 2026
+Kode proposal formal: COREXA-JDK-2026-R5
 
 DOKUMEN UNTUK KLIEN
 1. Proposal-CorExa-JDK.pdf
-   Proposal formal A4, 28 halaman, lengkap dengan lampiran persetujuan
-   dan formulir Change Request yang bisa diisi langsung di PDF.
+   Proposal formal A4, 27 halaman, lengkap dengan lampiran persetujuan
+   yang bisa diisi langsung di PDF. Formulir Change Request tersedia terpisah.
 2. Lembar-Persetujuan-CorExa.pdf
    Lampiran persetujuan terpisah, 2 halaman: identitas, keputusan,
    pernyataan pemahaman, catatan, serta ruang tanda tangan para pihak.
@@ -29,8 +29,8 @@ cukup di kolom yang tersedia, tambahkan lampiran dan sebutkan acuannya.
 Mengisi formulir tidak mengirim data atau persetujuan secara otomatis.
 
 KETENTUAN UTAMA
-Nilai paket jasa Rp15.000.000; seluruh 10 kebutuhan surat tercakup.
-Termin: Rp4.500.000 / Rp6.000.000 / Rp4.500.000 sesuai kemajuan.
+Nilai paket jasa Rp13.000.000; seluruh 10 kebutuhan surat tercakup.
+Termin: Rp6.500.000 / Rp3.900.000 / Rp2.600.000 sesuai kemajuan.
 Estimasi 8 minggu setelah akses dan kesepakatan siap.
 Pemeliharaan korektif 60 hari kalender sejak BAST.
 Dua putaran revisi minor terkoordinasi termasuk pada tahap UAT.

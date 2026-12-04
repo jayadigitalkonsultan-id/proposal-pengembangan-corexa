@@ -1,6 +1,7 @@
 node_modules/
 .tools/
 artifacts/
+TTD-RYAN.png
 dist/
 .env
 .env.*

@@ -7,6 +7,7 @@
 .export-documents>a{display:grid;gap:8px;border:1px solid #d8e3ed;padding:23px 26px;background:white;color:#6f879b;transition:border-color .2s,transform .2s}
 .export-documents>a:hover{border-color:#7dabc9;transform:translateY(-2px)}
 .export-documents strong{font-size:17px;font-weight:500;color:#234c6b}
+.export-documents>a.button{display:inline-flex;justify-self:start;padding:13px 20px;color:#173a62;font-size:13px}
 .export-doc-type{font-size:9px;letter-spacing:1.3px;color:#8b9fb0}
 .export-documents>a>span:last-child{font-size:12px;line-height:1.9}
 form .consent-label{display:flex;align-items:flex-start;gap:10px;margin:0 0 20px;font-size:12px;line-height:1.9;color:#5d758b}

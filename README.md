@@ -2,7 +2,7 @@
 
 Website proposal evaluasi, perbaikan, dan pengembangan CorExa untuk Program Studi S1 Akuntansi FEB Universitas Pancasila, disiapkan oleh CV Jaya Digital Konsultan.
 
-Nilai paket jasa **Rp15.000.000**, dengan estimasi pelaksanaan delapan minggu dan pemeliharaan korektif 60 hari kalender sejak BAST.
+Nilai paket jasa **Rp13.000.000**, dengan estimasi pelaksanaan delapan minggu dan pemeliharaan korektif 60 hari kalender sejak BAST.
 
 ## Hosting GitHub Pages
 
@@ -23,7 +23,7 @@ Workflow menyalin file publik ke `dist/` dan menerbitkannya. Tidak perlu menjala
 | `index.html` | Proposal web dan tombol unduh PDF formal |
 | `company-profile.html` | Profil perusahaan |
 | `formal-proposal.html` | Pratinjau dokumen formal |
-| `Proposal-CorExa-JDK.pdf` | Proposal formal 28 halaman |
+| `Proposal-CorExa-JDK.pdf` | Proposal formal 27 halaman |
 | `Lembar-Persetujuan-CorExa.pdf` | Persetujuan klien, dua halaman dengan kolom isian |
 | `Form-Perubahan-Lingkup-CorExa.pdf` | Formulir perubahan lingkup/biaya tambahan |
 | `Company-Profile-JDK.pdf` | Profil perusahaan versi PDF |
