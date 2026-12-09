@@ -1,12 +1,5 @@
 const menu=document.querySelector('.menu-toggle');
 const nav=document.querySelector('#main-nav');
-// The local workspace has the client copy. Hosted pages use the public PDF.
-if(location.protocol==='file:'){
- const signedForm='artifacts/Form-Konfirmasi-PT-CorExa-Tertandatangani.pdf';
- for(const link of document.querySelectorAll('a[download][href="Lembar-Persetujuan-CorExa.pdf"]')){
-  link.href=signedForm;
- }
-}
 menu?.addEventListener('click',()=>{
  const open=menu.getAttribute('aria-expanded')!=='true';
  menu.setAttribute('aria-expanded',String(open));
